@@ -20,7 +20,7 @@ Given project in Automatically catch your city weather. if you find another city
 Clone the project
 
 ```bash
-  git clone https://github.com/SavanGangani/clima.git
+  git clone https://github.com/Ansh8905/clima.git
 ```
 
 Go to the project directory
